@@ -12,4 +12,5 @@ Simple login screen. Just a username and password gets you into the system. Pass
 Register with just a name, username, and password. In the future we definitely will want to add more fields such as name, address (street, city, state, zip...), phone number, email, and even options to store payment information
 ![Create Product Screen](https://github.com/skydrennan/CrowdYap/blob/master/createProduct.png)
 From this screen you can create your new product. It has a drag and drop image adder, as well as a title, description, category, low and high costs, number of followers needed to unlock the low cost, and days to post it. Then you can click post and it will be added to the DB.
-We also have a product screen that we need to add a screenshot in for still.
+![Product Listing Screen](https://cloud.githubusercontent.com/assets/16216052/11752585/ae181e96-9ffd-11e5-8959-07e5ef6745d4.png)
+This is how the listed product appears when you post it online. It should also be how the news feed looks, although we will have multiple products, not just the one.
